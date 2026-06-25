@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1st Imperial - Game Image Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">1st Imperial</h1>
+                <p class="tagline">Tạo ảnh game đẹp - Chia sẻ ngay!</p>
+            </div>
+        </header>
+
+        <!-- Game Selection -->
+        <section class="game-selector">
+            <h2>Chọn Game</h2>
+            <div class="game-buttons">
+                <button class="game-btn active" data-game="honor-of-kings">
+                    <span class="game-icon">👑</span>
+                    <span>Honor of Kings</span>
+                </button>
+                <button class="game-btn" data-game="arena-of-valor">
+                    <span class="game-icon">⚔️</span>
+                    <span>Vương Giả Vinh Diệu</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Main Editor -->
+        <section class="editor-section">
+            <div class="editor-container">
+                <!-- Canvas Area -->
+                <div class="canvas-area">
+                    <h3>Xem Trước</h3>
+                    <canvas id="canvas" width="800" height="600"></canvas>
+                </div>
+
+                <!-- Controls -->
+                <div class="controls-area">
+                    <h3>Công Cụ Tùy Chỉnh</h3>
+
+                    <!-- Template Selection -->
+                    <div class="control-group">
+                        <label>Template</label>
+                        <select id="template-select">
+                            <option value="match-intro">Match Intro</option>
+                            <option value="profile-frame">Khung Hình Cá Nhân</option>
+                            <option value="team-frame">Khung Team</option>
+                            <option value="double-frame">Khung Đôi</option>
+                        </select>
+                    </div>
+
+                    <!-- Hero/Champion Selection -->
+                    <div class="control-group">
+                        <label>Tướng</label>
+                        <select id="hero-select">
+                            <option value="">Chọn tướng...</option>
+                        </select>
+                    </div>
+
+                    <!-- Skin Selection -->
+                    <div class="control-group">
+                        <label>Skin</label>
+                        <select id="skin-select">
+                            <option value="default">Mặc Định</option>
+                            <option value="epic">Epic</option>
+                            <option value="legendary">Legendary</option>
+                            <option value="mythic">Mythic</option>
+                        </select>
+                    </div>
+
+                    <!-- Text Customization -->
+                    <div class="control-group">
+                        <label>Tiêu Đề</label>
+                        <input type="text" id="title-input" placeholder="Nhập tiêu đề...">
+                    </div>
+
+                    <div class="control-group">
+                        <label>Mô Tả</label>
+                        <textarea id="description-input" placeholder="Nhập mô tả..."></textarea>
+                    </div>
+
+                    <!-- Color Picker -->
+                    <div class="control-group">
+                        <label>Màu Nền</label>
+                        <input type="color" id="bg-color" value="#1a1a2e">
+                    </div>
+
+                    <!-- Font Size -->
+                    <div class="control-group">
+                        <label>Kích Thước Chữ</label>
+                        <input type="range" id="font-size" min="10" max="100" value="40">
+                        <span id="font-size-display">40px</span>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="button-group">
+                        <button class="btn btn-preview" id="preview-btn">Cập Nhật Xem Trước</button>
+                        <button class="btn btn-download" id="download-btn">Tải Xuống</button>
+                        <button class="btn btn-share" id="share-btn">Chia Sẻ</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hero Gallery -->
+        <section class="hero-gallery">
+            <h2>Thư Viện Tướng</h2>
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Heroes will be loaded here dynamically -->
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 1st Imperial. Tạo ảnh game đẹp - Chia sẻ cùng bạn bè!</p>
+            <p>Contact: <a href="#">contact@1stimperial.com</a></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
